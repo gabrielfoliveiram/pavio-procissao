@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ExVoto" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/dados/ex_voto.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+nome = "Sino Rachado"
+descricao = "Toca a cada morte. A fileira de Trás ataca a cada abate."
+portador = 3
+gatilho = 3
+mult_intervalo = 0.8

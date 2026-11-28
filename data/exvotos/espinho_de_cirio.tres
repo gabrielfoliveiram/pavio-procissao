@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ExVoto" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/dados/ex_voto.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+nome = "Espinho de Círio"
+descricao = "Um tiro lento e longo. O Meio dispara projéteis no inimigo mais forte."
+portador = 2
+forma = 1
+alvo = 3
+mult_dano = 1.6
+mult_intervalo = 1.3
+bonus_alcance = 80.0

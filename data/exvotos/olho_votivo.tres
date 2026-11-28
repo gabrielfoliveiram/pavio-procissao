@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ExVoto" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/dados/ex_voto.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+nome = "Olho Votivo"
+descricao = "Vê quem está para cair. Todos miram o mais fraco."
+portador = 0
+alvo = 2
+mult_dano = 1.1
