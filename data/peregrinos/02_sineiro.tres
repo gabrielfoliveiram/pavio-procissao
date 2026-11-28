@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PeregrinoDados" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/dados/peregrino_dados.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+nome = "Sineiro"
+descricao = "Toca o sino quando apanha: o golpe ecoa em área."
+vida_max = 60.0
+cor = Color(0.52, 0.52, 0.5, 1)
+fileira_inicial = 0
+forma = 1
+gatilho = 1
+dano = 8.0
+intervalo = 1.0
+alcance = 170.0
+raio_area = 70.0

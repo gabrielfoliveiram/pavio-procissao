@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ExVoto" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/dados/ex_voto.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+nome = "Cálice de Sebo"
+descricao = "Recolhe o que sobra dos mortos. Mais cera por abate e mais vida."
+portador = 0
+cera_por_abate = 1.0
+bonus_vida = 10.0
